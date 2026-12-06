@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-11-20T13:56:20.137965",
+  "elapsed_seconds": 102.54,
+  "total_patches": 13834,
+  "policy": {
+    "min_valid_fraction": 0.95,
+    "max_cloud_fraction": 0.05,
+    "max_shadow_fraction": 0.05,
+    "max_haze_fraction": 0.1,
+    "min_snow_fraction_for_candidate": 0.5,
+    "min_cloud_fraction_for_cloud_pool": 0.2,
+    "max_nodata_fraction": 0.05,
+    "mixed_snow_threshold": 0.1,
+    "mixed_cloud_threshold": 0.1
+  },
+  "pool_breakdown": {
+    "ACCEPTED_CLEAR": 4095,
+    "ACCEPTED_SNOW_CANDIDATE": 5334,
+    "CLOUD_TRAINING_POOL": 55,
+    "MIXED_UNCERTAIN_POOL": 332,
+    "REJECTED_NODATA_OR_SHADOW": 4018,
+    "UNVERIFIED_COMPOSITE_POOL": 0
+  },
+  "pool_percentages": {
+    "ACCEPTED_CLEAR": 29.6,
+    "ACCEPTED_SNOW_CANDIDATE": 38.56,
+    "CLOUD_TRAINING_POOL": 0.4,
+    "MIXED_UNCERTAIN_POOL": 2.4,
+    "REJECTED_NODATA_OR_SHADOW": 29.04,
+    "UNVERIFIED_COMPOSITE_POOL": 0.0
+  },
+  "atmospheric_averages": {
+    "mean_valid_fraction": 0.7418,
+    "mean_nodata_fraction": 0.2443,
+    "mean_cloud_fraction": 0.0028,
+    "mean_snow_fraction": 0.4267,
+    "mean_shadow_fraction": 0.0023,
+    "mean_haze_fraction": 0.0037
+  },
+  "mixed_snow_cloud_count": 69,
+  "scenes_audited": 9,
+  "per_scene_breakdown": {
+    "manali_2026-01-21_8547043": {
+      "total_patches": 1650,
+      "pool_breakdown": {
+        "ACCEPTED_CLEAR": 857,
+        "ACCEPTED_SNOW_CANDIDATE": 404,
+        "CLOUD_TRAINING_POOL": 3,
+        "MIXED_UNCERTAIN_POOL": 13,
+        "REJECTED_NODATA_OR_SHADOW": 373,
+        "UNVERIFIED_COMPOSITE_POOL": 0
+      }
+    },
+    "manali_2026-01-21_8547147": {
+      "total_patches": 437,
+      "pool_breakdown": {
+        "ACCEPTED_CLEAR": 210,
+        "ACCEPTED_SNOW_CANDIDATE": 24,
+        "CLOUD_TRAINING_POOL": 0,
+        "MIXED_UNCERTAIN_POOL": 18,
+        "REJECTED_NODATA_OR_SHADOW": 185,
+        "UNVERIFIED_COMPOSITE_POOL": 0
+      }
+    },
+    "manali_2026-01-21_8547355": {
+      "total_patches": 2496,
+      "pool_breakdown": {
+        "ACCEPTED_CLEAR": 833,
+        "ACCEPTED_SNOW_CANDIDATE": 716,
+        "CLOUD_TRAINING_POOL": 4,
+        "MIXED_UNCERTAIN_POOL": 199,
+        "REJECTED_NODATA_OR_SHADOW": 744,
+        "UNVERIFIED_COMPOSITE_POOL": 0
+      }
+    },
+    "manali_2026-02-23_8618270": {
+      "total_patches": 1377,
+      "pool_breakdown": {
+        "ACCEPTED_CLEAR": 90,
+        "ACCEPTED_SNOW_CANDIDATE": 654,
+        "CLOUD_TRAINING_POOL": 8,
+        "MIXED_UNCERTAIN_POOL": 25,
+        "REJECTED_NODATA_OR_SHADOW": 600,
+        "UNVERIFIED_COMPOSITE_POOL": 0
+      }
+    },
+    "manali_2026-02-23_8618272": {
+      "total_patches": 174,
+      "pool_breakdown": {
+        "ACCEPTED_CLEAR": 0,
+        "ACCEPTED_SNOW_CANDIDATE": 0,
+        "CLOUD_TRAINING_POOL": 0,
+        "MIXED_UNCERTAIN_POOL": 0,
+        "REJECTED_NODATA_OR_SHADOW": 174,
+        "UNVERIFIED_COMPOSITE_POOL": 0
+      }
+    },
+    "manali_2026-02-23_8618452": {
+      "total_patches": 765,
+      "pool_breakdown": {
+        "ACCEPTED_CLEAR": 3,
+        "ACCEPTED_SNOW_CANDIDATE": 367,
+        "CLOUD_TRAINING_POOL": 13,
+        "MIXED_UNCERTAIN_POOL": 14,
+        "REJECTED_NODATA_OR_SHADOW": 368,
+        "UNVERIFIED_COMPOSITE_POOL": 0
+      }
+    },
+    "manali_2026-02-23_8618816": {
+      "total_patches": 2704,
+      "pool_breakdown": {
+        "ACCEPTED_CLEAR": 496,
+        "ACCEPTED_SNOW_CANDIDATE": 1475,
+        "CLOUD_TRAINING_POOL": 26,
+        "MIXED_UNCERTAIN_POOL": 58,
+        "REJECTED_NODATA_OR_SHADOW": 649,
+        "UNVERIFIED_COMPOSITE_POOL": 0
+      }
+    },
+    "manali_2026-05-27_8808917": {
+      "total_patches": 2548,
+      "pool_breakdown": {
+        "ACCEPTED_CLEAR": 1134,
+        "ACCEPTED_SNOW_CANDIDATE": 912,
+        "CLOUD_TRAINING_POOL": 1,
+        "MIXED_UNCERTAIN_POOL": 1,
+        "REJECTED_NODATA_OR_SHADOW": 500,
+        "UNVERIFIED_COMPOSITE_POOL": 0
+      }
+    },
+    "manali_2026-05-27_8808946": {
+      "total_patches": 1683,
+      "pool_breakdown": {
+        "ACCEPTED_CLEAR": 472,
+        "ACCEPTED_SNOW_CANDIDATE": 782,
+        "CLOUD_TRAINING_POOL": 0,
+        "MIXED_UNCERTAIN_POOL": 4,
+        "REJECTED_NODATA_OR_SHADOW": 425,
+        "UNVERIFIED_COMPOSITE_POOL": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+# ==============================================================================
+# Alpine Explorer 2.0 - GPU Training Configuration Schema
+# Phase 7: GPU Training, Experiment Tracking and Checkpointing
+# Target Hardware: NVIDIA GeForce RTX 3050 Laptop GPU (4.0 GB VRAM)
+# ==============================================================================
+
+model:
+  backbone_name: "microsoft/swin-tiny-patch4-window7-224"
+  num_classes: 6
+  in_channels: 3
+  frozen_stages: 2
+  head_dim: 256
+  dropout_p: 0.3
+  gradient_checkpointing: false
+  enable_ridge_override: false
+  enable_dem: false
+  enable_month: false
+
+training:
+  epochs: 20
+  batch_size: 16
+  accum_steps: 1
+  learning_rate_head: 0.0001
+  learning_rate_backbone: 0.00001
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  amp_enabled: true
+  seed: 42
+
+hardware:
+  target_device: "cuda"
+  vram_safety_threshold_gb: 3.5
+  candidate_batch_sizes: [16, 8, 4]
+  num_workers: 0
+
+loss:
+  type: "focal"
+  gamma: 2.0
+  class_weights: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+  auto_class_weights: false
+  hnm_penalty: 5.0
+  edge_boost: 1.5
+
+data:
+  splits_path: "alpine_explorer/data/splits/dataset_splits_v2.json"
+  ground_truth_path: "alpine_explorer/data/ground_truth/gold_standard_labels.json"
+  min_samples_per_class: 10
+  allow_partial_classes: false
+
+logging:
+  output_dir: "alpine_explorer/runs"
+  save_top_k: 3
+  use_tensorboard: false
+  plot_convergence: true

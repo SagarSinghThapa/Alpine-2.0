@@ -1,0 +1,45 @@
+{
+  "total_records": 562,
+  "pure_ground_truth_count": 510,
+  "excluded_or_ambiguous_count": 52,
+  "class_distribution": {
+    "snow_ice": 334,
+    "barren": 28,
+    "EXCLUDED_NODATA_OR_SKIPPED": 42,
+    "AMBIGUOUS_MIXED": 10,
+    "water": 1,
+    "forest": 18,
+    "cloud": 127,
+    "urban": 2
+  },
+  "reservation_distribution": {
+    "TRAINING_CANDIDATE_PENDING_BUFFER": 197,
+    "EXCLUDED_AMBIGUOUS": 52,
+    "PENDING_SPATIAL_LEAKAGE_AUDIT": 102,
+    "LOCKED_TEST": 156,
+    "HISTORICAL_VALIDATION": 55
+  },
+  "source_distribution": {
+    "snow_candidates_human_review.csv": 229,
+    "human_review_v2_frozen.csv": 100,
+    "gui_tasks_v2.csv": 233
+  },
+  "scene_distribution": {
+    "munsyari_jan26_composite.tif": 200,
+    "manali_mar26_composite.tif": 129,
+    "manali_aug26_composite.tif": 176,
+    "manali_apr26_composite.tif": 50,
+    "darjeeling_aug26_composite.tif": 5,
+    "ooty_aug26_composite.tif": 2
+  },
+  "source_file_hashes": {
+    "snow_candidates_human_review.csv": "02a45622240a5b10e06d144893c1825b1f49f6b4a24fa931b2bd6ce0daa84567",
+    "human_review_v2_frozen.csv": "f63e0bcb028d291b690a5d2b5cb8001312ecc4233c0f9298fbaff899bcca65bf",
+    "gui_tasks_v2.csv": "390361af1e73c7933999db1a11cfc3e2b851fe57f76eb9e7a317554ff08cb4c6"
+  },
+  "output_file_hashes": {
+    "gold_standard_labels.json": "9647ffa052a53eb044e0772f71c07127b173a3a59a754ddf94e19d26104464c1",
+    "gold_standard_labels.csv": "345ea080142a90d4de1f714a77c2b55ad9eb4b5af440153e905b5196348d20b4"
+  },
+  "timestamp": "2026-11-20T09:24:27.792027+00:00"
+}

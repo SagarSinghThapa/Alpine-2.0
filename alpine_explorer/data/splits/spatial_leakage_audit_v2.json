@@ -1,0 +1,267 @@
+{
+  "version": "2.0",
+  "generated_at": "2026-11-20T12:18:41.363697+00:00",
+  "buffer_threshold_meters": 2000.0,
+  "split_counts": {
+    "total_patches_indexed": 14396,
+    "total_supervised_records": 562,
+    "total_strip_patches": 13834,
+    "supervised_train": 197,
+    "supervised_val": 157,
+    "locked_test": 156,
+    "excluded_ambiguous": 52,
+    "ssl_train_pool": 1104,
+    "unlabelled_val_pool": 2664,
+    "buffer_quarantined": 8495,
+    "rejected_pool": 1571
+  },
+  "strip_allocation": {
+    "training_strip_ids": [
+      "8547043",
+      "8547355",
+      "8618270",
+      "8618272",
+      "8618816",
+      "8808946"
+    ],
+    "evaluation_strip_ids": [
+      "8547147",
+      "8618452",
+      "8808917"
+    ]
+  },
+  "minimum_pairwise_distances": {
+    "supervised_train_to_locked_test": {
+      "min_distance_meters": 302737.08,
+      "mean_distance_meters": 375524.47,
+      "pair_count": 30732,
+      "violations_under_2km": 0,
+      "closest_pair": [
+        "munsyari_jan26_composite.tif_309_1954",
+        "manali_aug26_composite.tif_10304_8960"
+      ]
+    },
+    "supervised_train_to_supervised_val": {
+      "min_distance_meters": 296389.95,
+      "mean_distance_meters": 360798.97,
+      "pair_count": 30929,
+      "violations_under_2km": 0,
+      "closest_pair": [
+        "munsyari_jan26_composite.tif_309_1954",
+        "manali_apr26_composite.tif_11872_10752"
+      ]
+    },
+    "ssl_train_to_locked_test": {
+      "min_distance_meters": 2013.09,
+      "mean_distance_meters": 49404.34,
+      "pair_count": 172224,
+      "violations_under_2km": 0,
+      "closest_pair": [
+        "manali_2026-02-23_8618816_3360_8736",
+        "manali_aug26_composite.tif_4032_8736"
+      ]
+    },
+    "ssl_train_to_supervised_val": {
+      "min_distance_meters": 2006.47,
+      "mean_distance_meters": 58581.6,
+      "pair_count": 173328,
+      "violations_under_2km": 0,
+      "closest_pair": [
+        "manali_2026-01-21_8547355_8736_10976",
+        "manali_mar26_composite.tif_10721_10766"
+      ]
+    }
+  },
+  "zero_leakage_guarantees": {
+    "zero_train_eval_overlap": true,
+    "buffer_distance_guarantee_gt": true,
+    "buffer_distance_guarantee_ssl": true,
+    "manali_march_training_exclusion": true,
+    "whole_strip_isolation": true
+  },
+  "seasonal_stratification": {
+    "WINTER": {
+      "supervised_train": 197,
+      "supervised_val": 0,
+      "locked_test": 0,
+      "excluded_ambiguous": 3,
+      "ssl_train_pool": 963,
+      "unlabelled_val_pool": 617,
+      "buffer_quarantined": 7027,
+      "rejected_pool": 996
+    },
+    "SPRING_TRANSITION": {
+      "supervised_train": 0,
+      "supervised_val": 152,
+      "locked_test": 0,
+      "excluded_ambiguous": 27,
+      "ssl_train_pool": 141,
+      "unlabelled_val_pool": 2047,
+      "buffer_quarantined": 1468,
+      "rejected_pool": 575
+    },
+    "MONSOON_SUMMER": {
+      "supervised_train": 0,
+      "supervised_val": 5,
+      "locked_test": 156,
+      "excluded_ambiguous": 22,
+      "ssl_train_pool": 0,
+      "unlabelled_val_pool": 0,
+      "buffer_quarantined": 0,
+      "rejected_pool": 0
+    },
+    "AUTUMN_CLEAR": {
+      "supervised_train": 0,
+      "supervised_val": 0,
+      "locked_test": 0,
+      "excluded_ambiguous": 0,
+      "ssl_train_pool": 0,
+      "unlabelled_val_pool": 0,
+      "buffer_quarantined": 0,
+      "rejected_pool": 0
+    }
+  },
+  "supervised_class_distributions": {
+    "supervised_train": {
+      "snow_ice": 185,
+      "barren": 12
+    },
+    "supervised_val": {
+      "snow_ice": 139,
+      "barren": 9,
+      "water": 1,
+      "forest": 5,
+      "urban": 2,
+      "cloud": 1
+    },
+    "locked_test": {
+      "snow_ice": 10,
+      "cloud": 126,
+      "barren": 7,
+      "forest": 13
+    },
+    "excluded_ambiguous": {
+      "EXCLUDED_NODATA_OR_SKIPPED": 42,
+      "AMBIGUOUS_MIXED": 10
+    }
+  },
+  "spatial_bounding_boxes": {
+    "supervised_train": {
+      "EPSG:32644": {
+        "count": 197,
+        "bounds": [
+          403593.0,
+          3361749.0,
+          450225.0,
+          3398037.0
+        ]
+      }
+    },
+    "supervised_val": {
+      "EPSG:32645": {
+        "count": 5,
+        "bounds": [
+          621954.0,
+          2991258.0,
+          628674.0,
+          2993946.0
+        ]
+      },
+      "EPSG:32643": {
+        "count": 152,
+        "bounds": [
+          689235.0,
+          3555471.0,
+          725739.0,
+          3588399.0
+        ]
+      }
+    },
+    "locked_test": {
+      "EPSG:32643": {
+        "count": 156,
+        "bounds": [
+          688557.0,
+          1262949.0,
+          721221.0,
+          3588825.0
+        ]
+      }
+    },
+    "excluded_ambiguous": {
+      "EPSG:32643": {
+        "count": 49,
+        "bounds": [
+          689235.0,
+          3554442.0,
+          722328.0,
+          3589071.0
+        ]
+      },
+      "EPSG:32644": {
+        "count": 3,
+        "bounds": [
+          403005.0,
+          3364866.0,
+          425952.0,
+          3384405.0
+        ]
+      }
+    },
+    "ssl_train_pool": {
+      "EPSG:32643": {
+        "count": 1104,
+        "bounds": [
+          689907.0,
+          3554127.0,
+          725541.0,
+          3589071.0
+        ]
+      }
+    },
+    "unlabelled_val_pool": {
+      "EPSG:32643": {
+        "count": 2664,
+        "bounds": [
+          689235.0,
+          3554070.0,
+          725550.0,
+          3589071.0
+        ]
+      }
+    },
+    "buffer_quarantined": {
+      "EPSG:32643": {
+        "count": 8495,
+        "bounds": [
+          689235.0,
+          3554127.0,
+          725718.0,
+          3589071.0
+        ]
+      }
+    },
+    "rejected_pool": {
+      "EPSG:32643": {
+        "count": 1571,
+        "bounds": [
+          689235.0,
+          3554070.0,
+          725718.0,
+          3589071.0
+        ]
+      }
+    }
+  },
+  "asset_checksums": {
+    "gold_standard_labels.json": "d3e7377f757c64a07d0248f4c305cacca812cd21d548df46285d034ff9b1ec16",
+    "patch_manifest_v2.json": "2d96eba367128ef80fa419b1d9018a9b337ca4f843ac5c998c656d628df99051",
+    "strips.json": "7a57467c9e7867c3aa973d376bcc59fc88cb2d5807499464734f0896b5f39e42",
+    "scenes.json": "95cb28b95fe7dff77fa73f3ab624f5016eb06f680c79094f7091497827bd46fc",
+    "human_review_v2_frozen.csv": "f63e0bcb028d291b690a5d2b5cb8001312ecc4233c0f9298fbaff899bcca65bf",
+    "best_model.pt": "df11f37a7e3622730a06ebf49655a219cc4f29e6ce61c3a84e3626583d97b4b3",
+    "dataset_splits_v2.json": "77d28f89ab4b06db11e1cad853dcdef2f63cc04a220feeda7cd26b57a4145468",
+    "spatial_leakage_audit_v2.json": "73638f3dfcd4a33287b3b1bdec84251d9c90e6067bb1acfd7aac696c698be9b8",
+    "spatial_leakage_audit_v2.md": "50d93f6d2abb6d859fa420d5d56a083c2f33196419bc67fa77f922f2506dd0c1"
+  }
+}

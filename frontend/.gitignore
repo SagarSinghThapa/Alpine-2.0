@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.env*
+tsconfig.tsbuildinfo
+!package.json
+!package-lock.json
+!tsconfig.json
+!.eslintrc.json

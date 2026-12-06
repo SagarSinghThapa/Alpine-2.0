@@ -1,0 +1,12 @@
+streamlit
+torch
+torchvision
+transformers
+Pillow
+folium
+streamlit-folium
+plotly
+numpy
+requests
+rasterio
+scipy
